@@ -14,3 +14,6 @@ Welcome to the ProfessionalPartnerships wiki!
 1. [Admin Users](https://localhost:44372/Admin/SearchUsers)
 1. [Manage System](https://localhost:44372/ManageSystem)
 1. [Manage Enrollments](https://localhost:44372/Enrollments/List)
+
+## IT Admin Functions
+1. [System Configuration Values](https://localhost:44372/ConfigurationValues)
