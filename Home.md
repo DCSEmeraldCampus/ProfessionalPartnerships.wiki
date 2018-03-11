@@ -7,7 +7,7 @@ Welcome to the ProfessionalPartnerships wiki!
 1. [Student Dashboad](https://localhost:44372/StudentDashboard)
 
 ## Professional Functions
-1. [Dashboard](https://localhost:44372/ProfessionalDashboard)
+1. [Dashboard](https://localhost:44372/ProfessionalDashboard) <-- needs to be logged as professional user currently
 
 ## Admin Functions
 1. [Admin Programs](https://localhost:44372/Admin/Programs)
