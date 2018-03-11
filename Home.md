@@ -22,14 +22,14 @@ Welcome to the ProfessionalPartnerships wiki!
 
 
 ### Invite Users Notes
-1.) Log in as an administrator
-2.) Navigate to Manage Users
-3.) Click Invite User
-4.) Enter any email address
-5.) Choose Role
-5a.) If Professional, Choose Company
-6.) Receive invitation email
-7.) Click Link
-8.) Click Login with Google
-9.) Enter First/Last Name
-10.) You're done
+1. Log in as an administrator
+1. Navigate to Manage Users
+1. Click Invite User
+1. Enter any email address
+1. Choose Role
+1. If Professional, Choose Company
+1. Receive invitation email
+1. Click Link
+1. Click Login with Google
+1. Enter First/Last Name
+1. You're done
