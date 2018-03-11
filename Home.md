@@ -2,7 +2,6 @@ Welcome to the ProfessionalPartnerships wiki!
 
 # Testing Notes
 
-1. [Manage System](https://localhost:44372/ManageSystem)
 
 ## Students Functions
 1. [Student Dashboad](https://localhost:44372/StudentDashboard)
@@ -10,3 +9,4 @@ Welcome to the ProfessionalPartnerships wiki!
 ## Admin Functions
 1. [Admin Programs](https://localhost:44372/Admin/Programs)
 1. [Admin Users](https://localhost:44372/Admin/SearchUsers)
+1. [Manage System](https://localhost:44372/ManageSystem)
