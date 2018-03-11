@@ -21,6 +21,7 @@ Welcome to the ProfessionalPartnerships wiki!
 1. [System Configuration Values](https://localhost:44372/ConfigurationValues)
 
 
+# Other Notes
 ### Invite Users Notes
 1. Log in as an administrator
 1. Navigate to Manage Users
